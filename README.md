@@ -105,3 +105,5 @@ DATA_DIGGER
 - Learn table relationships.
 - Analyze customer orders.
 - Calculate product sales and revenue.
+
+✨ VIDEO FOR THIS PROJECT - https://drive.google.com/file/d/1u8YlECvYyQntXp4Ze6NXVUAFoEhRFjCq/view?usp=drivesdk 
